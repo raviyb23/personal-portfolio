@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+:root {
+    --primary: #6044d2;
+    --primary-hover: #7357e8;
+    --primary-light: #f0edff;
+    --text-primary: #24212f;
+    --text-secondary: #777482;
+    --background: #ffffff;
+    --background-light: #f8f7fc;
+    --border: #eceaf2;
+    --black: #000;
+    --black-soft: #171717;
+    --black-muted: #24262f;
+    --gray: #4e525a;
+    --lavender: #6e06f2;
+    --lavender-soft: #6e06f266;
+    --neutral-b8: #b8b8b8;
+    --neutral-e6: #e6e6e6;
+    --white: #ffffff;
+    --font-inter: 'Inter', sans-serif;
+    --duration-fast: 160ms;
+    --duration-base: 200ms;
+    --duration-slow: 300ms;
+    --ease-standard: ease;
+}
+
+@theme {
+    --color-primary: #6044d2;
+    --color-primary-hover: #7357e8;
+    --color-primary-light: #f0edff;
+    --color-text-primary: #24212f;
+    --color-text-secondary: #777482;
+    --color-background: #ffffff;
+    --color-background-light: #f8f7fc;
+    --color-border: #eceaf2;
+    --color-white: #ffffff;
+    --color-black: #000;
+    --color-black-soft: #171717;
+    --color-black-muted: #24262f;
+    --color-gray: #4e525a;
+    --color-lavender: #6e06f2;
+    --color-lavender-soft: #6e06f266;
+    --color-neutral-b8: #b8b8b8;
+    --color-neutral-e6: #e6e6e6;
+
+    --font-sans: 'Inter', sans-serif;
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.375rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+    --text-4xl: 3rem;
+    --text-5xl: 3.625rem;
+    --text-6xl: 5.625rem;
+
+    --font-weight-light: 300;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --leading-base: 1.6;
+    --leading-tight: 1.2;
+
+    --spacing: 0.25rem;
+    --spacing-xs: 0.3125rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.25rem;
+    --spacing-lg: 1.5625rem;
+    --spacing-xl: 2.5rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 1024px;
+    --breakpoint-xl: 1200px;
+    --breakpoint-2xl: 1440px;
+    --breakpoint-3xl: 1920px;
+
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-full: 50rem;
+
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.04);
+    --shadow-md: 0 8px 30px rgba(30, 20, 60, 0.07);
+
+    --container-portfolio: 84.375rem;
+    --container-section: 96px;
+
+    --transition-duration-fast: 160ms;
+    --transition-duration-base: 200ms;
+    --transition-duration-slow: 300ms;
+    --ease-standard: ease;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        color: var(--color-text-primary);
+        background-color: var(--color-background);
+    }
+
+    span {
+        color: var(--color-lavender);
+    }
+}
+
+@keyframes experience-progress-fill {
+    from {
+        transform: scaleY(0);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
+
+@supports (animation-timeline: view()) {
+    .experience .experience-item .experience-progress-fill {
+        transform: scaleY(0);
+        animation: experience-progress-fill 1ms linear both;
+        animation-range: entry 0% exit 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .experience .experience-item .experience-progress-fill {
+        animation: none;
+        transform: scaleY(1);
+    }
+}
+
+.my-special-place canvas {
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    user-select: none;
+}
+
+.my-special-place canvas:active {
+    cursor: grabbing;
+}
