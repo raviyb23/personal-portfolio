@@ -159,7 +159,7 @@ function ProjectDetail() {
     }
 
     return (
-        <section className="project-detail flex flex-col gap-10 pb-16 font-sans text-text-primary lg:gap-16 lg:pb-24">
+        <section className="project-detail flex flex-col gap-10 pb-16 pt-[75px] font-sans text-text-primary lg:gap-16 lg:pb-24 lg:pt-[100px]">
             <div className="project-detail-heading flex items-start justify-between gap-5">
                 <div className="project-detail-title max-w-[1350px]">
                     <h2 className="m-0 text-[50px] font-bold leading-[50px] tracking-[-2px] text-text-primary lg:text-[70px] lg:leading-[70px] lg:tracking-[-2.8px]">
