@@ -44,7 +44,7 @@ function ProjectSection({ title, content }) {
 
     return (
         <div className="project-detail-section">
-            <h2 className="m-0 mb-5 text-[24px] leading-[1.2] text-text-primary lg:text-[32px]">{title}</h2>
+            <h2 className="m-0 mb-5 text-[24px] leading-[1.2] font-bold text-text-primary lg:text-[32px]">{title}</h2>
             {Array.isArray(content) ? (
                 <ul className="grid list-disc gap-2 pl-5">
                     {content.map((item, index) => (
@@ -52,7 +52,7 @@ function ProjectSection({ title, content }) {
                     ))}
                 </ul>
             ) : (
-                <p className="m-0 whitespace-pre-wrap break-words text-[18px] leading-[1.6] text-text-secondary">{content}</p>
+                <p className="m-0 whitespace-pre-wrap break-words text-[18px] leading-[21px] font-normal text-text-secondary">{content}</p>
             )}
         </div>
     );
