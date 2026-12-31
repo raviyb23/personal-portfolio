@@ -14,7 +14,7 @@ function Skills() {
             <div className="skills-container flex flex-col gap-[60px] lg:flex-row lg:gap-2.5">
                 {skills.map((skill, index) => (
                     <div className="skills-category flex flex-1 flex-col gap-5" key={index}>
-                        <h4 className="skills-category-title text-[20px] leading-6 text-black-muted lg:text-[24px] lg:leading-[33px]">
+                        <h4 className="skills-category-title text-[20px] leading-6 font-bold text-black-muted lg:text-[24px] lg:leading-[33px]">
                             {skill.category}
                         </h4>
 
