@@ -28,13 +28,13 @@ function ProjectCard() {
 
                                 <div className="project-card-content relative flex h-min w-full min-w-[200px] flex-none flex-col items-start gap-2.5">
                                     {project.title && (
-                                        <h2 className="project-card-title m-0 font-bold lg:text-[56px] lg:leading-[67px]">
+                                        <h2 className="project-card-title m-0 font-bold text-[36px] leading-[43px] lg:text-[56px] lg:leading-[67px]">
                                             {project.title}
                                         </h2>
                                     )}
 
                                     {project.description && (
-                                        <p className="project-card-description m-0 h-auto w-full flex-none break-words font-normal text-gray whitespace-pre-wrap lg:w-[60%] lg:text-[24px] lg:leading-7">
+                                        <p className="project-card-description m-0 h-auto w-full flex-none break-words font-normal text-gray whitespace-pre-wrap text-[18px] leading-[21px] lg:w-[60%] lg:text-[24px] lg:leading-7">
                                             {project.description}
                                         </p>
                                     )}
