@@ -5,7 +5,7 @@ function SocialIcons() {
     const socialLinks = [
         {
             name: "Instagram",
-            url: "",
+            url: "https://www.instagram.com/ravi_reddy_yb/",
             icon: <FaInstagram />
         },
         {
